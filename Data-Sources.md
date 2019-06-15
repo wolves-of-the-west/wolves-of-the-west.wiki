@@ -28,7 +28,7 @@
 1. Wolf losses (and perhaps others?) are unconfirmed.
 1. Reports are released every 5 years.
 
-## [Cattle Predator Loss](https://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1427)
+## [Cattle Predator Loss](https://usda.library.cornell.edu/concern/publications/5712m654p?locale=en)
 
 ### Pros
 
