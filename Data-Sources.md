@@ -20,6 +20,7 @@
 ### Pros
 
 1. Detailed loss numbers (both predator and non-predator).
+1. CSV data is available by downloading the ZIP.
 
 ### Cons
 
