@@ -44,7 +44,12 @@
 
 ## [NAHMS General Studies](https://www.aphis.usda.gov/aphis/ourfocus/animalhealth/monitoring-and-surveillance/nahms/nahms_general_studies)
 
-Need to analyze.
+1. Need to analyze further.
+1. Data is only provided in PDFs. I e-mailed on June 6th 2019 and received this response:
+
+> I’m afraid that we only have data publicly available in PDF right now.  We are currently working on modernizing our data delivery and plan on providing our data in an easier to consume manner in the near future. 
+
+> We do allow for limited access to our data here in our secured data lab in Fort Collins Colorado for research purposes.  Because of our requirements to maintain data provider confidentiality, we do not make record level data available outside of our data lab.  If that is something you’re interested in, please submit a formal research proposal to NAHMS (you can email it to me) and our management team will evaluate the proposal and make a decision on granting access or not.
 
 # U.S. Fish & Wildlife Service
 
