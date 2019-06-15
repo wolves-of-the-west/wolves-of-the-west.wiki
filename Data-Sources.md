@@ -69,4 +69,5 @@
 # Misc.
 
 [Data from: Assessing the relationship between illegal hunting of ungulates, wild prey occurrence and livestock depredation rate by large carnivores](https://datadryad.org/handle/10255/dryad.190492)
+
 An interesting consideration: illegal hunting worsens predation.
